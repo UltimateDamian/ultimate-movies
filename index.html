@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nine Sols — Proyecto</title>
+  <meta name="description" content="Página fan / presentación de Nine Sols - proyecto escolar" />
+  <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Nine Sols</h1>
+
+      <nav class="main-nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="#" data-modal="modal-protagonista">Protagonista</a></li>
+          <li><a href="#" data-modal="modal-aliados">Aliados</a></li>
+          <li><a href="#" data-modal="modal-villanos">Villanos / Jefes</a></li>
+          <li><a href="#" data-modal="modal-historia">Historia</a></li>
+          <li><a href="#" data-modal="modal-mecanicas">Mecánicas</a></li>
+          <li><a href="#" data-modal="modal-mitologia">Mitología China</a></li>
+        </ul>
+      </nav>
+
+      <div class="controls">
+        <button id="themeToggle" class="theme-btn" aria-label="Cambiar tema">Tema</button>
+        <button id="menuBtn" class="hamburger" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Inicio: sin cambios funcionales -->
+    <section id="inicio" class="hero">
+      <div class="hero-text">
+        <h2>Nine Sols — Sinopsis</h2>
+        <p class="lead">
+         En el reino de <strong>New Kunlun</strong>, la antigua raza de los <strong>Solarianos</strong> desafió a los dioses para escapar de la muerte.<br><br>
+        Ahora, tras siglos de silencio, <strong>Yi</strong> despierta en un mundo gobernado por los <strong>Nueve Soles</strong>, decididos a controlar el ciclo de la vida con tecnología divina.<br><br>
+        Guiado por la venganza y el eco de su pasado, Yi emprende una travesía para destruir a los Soles y revelar la verdad que yace entre la fe, la ciencia… y el alma.
+        </p>
+        <p class="credit">Creadores: <strong>Red Candle Games</strong></p>
+      </div>
+
+      <div class="hero-cover">
+        <!-- Reemplaza por la portada real -->
+        <img src="https://www.adrenaline.com.br/wp-content/uploads/2024/09/nine-sols-cover.jpg" alt="Portada de Nine Sols" class="cover-img">
+      </div>
+    </section>
+
+    <!-- Mantenemos aquí un resumen de secciones (opcional, informativo) -->
+    <section class="overview">
+      <div class="overview-cards">
+        <article class="overview-card">
+          <h4>Personajes</h4>
+          <p class="muted">Explora el protagonista, aliados y villanos.</p>
+        </article>
+        <article class="overview-card">
+          <h4>Historia</h4>
+          <p class="muted">Resumen del lore y temas mitológicos.</p>
+        </article>
+        <article class="overview-card">
+          <h4>Mecánicas</h4>
+          <p class="muted">Combate, parry, exploración y jefes.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>Proyecto escolar — página dedicada a Nine Sols. Reemplaza las imágenes por URLs válidas y añade créditos si corresponde.</p>
+  </footer>
+
+  <!-- ===========================
+       MODALES (ventanas sobrepuestas)
+       Cada modal tiene id único y clase .modal
+       Reemplazá las URLs en los src marcados con <!-- URL_... -->
+       ============================ -->
+
+  <!-- Modal: Protagonista (Yi + Heng) -->
+  <div class="modal" id="modal-protagonista" aria-hidden="true" role="dialog" aria-labelledby="title-protagonista">
+    <div class="modal-overlay" data-close></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" data-close aria-label="Volver atrás">← Volver atrás</button>
+      <div class="modal-inner">
+        <h2 id="title-protagonista">Yi — Protagonista</h2>
+        <div class="modal-grid">
+          <div class="modal-img">
+            <!-- PONER URL DE IMAGEN DE YI AQUÍ -->
+            <img src="https://ninesols.wiki.gg/images/thumb/Character_entry_Yi.png/300px-Character_entry_Yi.png?4e2281" alt="Yi — imagen placeholder" onerror="this.src='https://via.placeholder.com/460x260?text=Yi'">
+          </div>
+          <div class="modal-text">
+            <p>
+              Yi es el protagonista: un guerrero marcado por la pérdida y la responsabilidad.
+              Hábil en combate cuerpo a cuerpo y con un enfoque en el parry y timing; su viaje
+              está impulsado por la búsqueda de la verdad tras la caída de los Nueve Soles.
+            </p>
+
+            <h4>Heng — su hermana</h4>
+            <p>
+              Heng es la hermana de Yi. Su conexión es central en la narrativa: Heng representa el lazo emocional
+              que humaniza a Yi y la clave de varios descubrimientos del pasado. La relación entre Yi y Heng
+              profundiza los temas de familia, memoria y sacrificio en el juego.
+            </p>
+
+            <p class="muted small">(Reemplazá la imagen por la URL del recurso que quieras mostrar.)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Aliados -->
+  <div class="modal" id="modal-aliados" aria-hidden="true" role="dialog" aria-labelledby="title-aliados">
+    <div class="modal-overlay" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close aria-label="Volver atrás">← Volver atrás</button>
+      <div class="modal-inner">
+        <h2 id="title-aliados">Aliados</h2>
+
+        <!-- Shuanshuan -->
+        <section class="person">
+          <div class="person-img"><img src="https://pbs.twimg.com/media/GRRn4euWkAAUoOI?format=jpg&name=4096x4096" alt="Shuanshuan" onerror="this.src='https://via.placeholder.com/360x200?text=Shuanshuan'"></div>
+          <div class="person-text">
+            <h4>Shuanshuan</h4>
+            <p class="muted">Shuanshuan es el niño huérfano que se convierte en “hermano menor” de Yi. Su curiosidad, bondad y vínculo con Yi representan cómo la humanidad y los Apemen participan en la historia de los Sols. Gracias a él, Yi comienza a ver más allá de la venganza.</p>
+          </div>
+        </section>
+
+        <!-- Ruyi -->
+        <section class="person">
+          <div class="person-img"><img src="https://ninesols.wiki.gg/images/thumb/Character_entry_Ruyi.png/300px-Character_entry_Ruyi.png?44396d" alt="Ruyi" onerror="this.src='https://via.placeholder.com/360x200?text=Ruyi'"></div>
+          <div class="person-text">
+            <h4>Ruyi</h4>
+            <p class="muted">Ruyi es la inteligencia artificial que acompaña a Yi desde su base. Como asistente, consejero y analista, conecta la tecnología Solariana con la misión de Yi, y refuerza el tema de la ciencia y la memoria en el juego.</p>
+          </div>
+        </section>
+
+        <!-- Kuafu -->
+        <section class="person">
+          <div class="person-img"><img src="https://ninesols.wiki.gg/images/thumb/Character_entry_Kuafu.png/300px-Character_entry_Kuafu.png?44b77b" alt="Kuafu" onerror="this.src='https://via.placeholder.com/360x200?text=Kuafu'"></div>
+          <div class="person-text">
+            <h4>Kuafu</h4>
+            <p class="muted">Kuafu es el ingeniero y antiguo Sol que se convierte en aliado de Yi. Su rol práctico es mejorar equipamiento, diseñar armas y apoyar la evacuación de los Apemen. En lo narrativo, representa redención y acción transformadora.</p>
+          </div>
+        </section>
+
+        <!-- Shennong -->
+        <section class="person">
+          <div class="person-img"><img src="https://ninesols.wiki.gg/images/ShennongP.png?7a28ce" alt="Shennong" onerror="this.src='https://via.placeholder.com/360x200?text=Shennong'"></div>
+          <div class="person-text">
+            <h4>Shennong</h4>
+            <p class="muted">Shennong es el sabio del pueblo que domina las toxinas y se convierte en líder de los Apemen. Ayuda a Yi con medicina y conocimiento, y encarna la voz de la humanidad que cuestiona el sistema de los Sols.</p>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Villanos / Jefes -->
+  <div class="modal" id="modal-villanos" aria-hidden="true" role="dialog" aria-labelledby="title-villanos">
+    <div class="modal-overlay" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close aria-label="Volver atrás">← Volver atrás</button>
+      <div class="modal-inner">
+        <h2 id="title-villanos">Villanos / Jefes</h2>
+
+        <!-- Goumang -->
+        <section class="person">
+          <div class="person-img"><img src="https://ninesols.wiki.gg/images/thumb/Character_entry_Goumang.png/300px-Character_entry_Goumang.png?993d92" alt="Goumang" onerror="this.src='https://via.placeholder.com/360x200?text=Goumang'"></div>
+          <div class="person-text">
+            <h4>Goumang</h4>
+            <p class="muted">Goumang, la Sol dedicada a la agricultura, creyó que podía alimentar a todos. Su obsesión con la eficiencia la llevó a sacrificar al «débil», incluyendo humanos. Su traición y rivalidad con Yi la convierten en una antagonista compleja: no solo la quieren derrotar, sino comprender.</p>
+          </div>
+        </section>
+
+        <!-- Yanlao -->
+        <section class="person">
+          <div class="person-img"><img src="https://ninesols.wiki.gg/images/thumb/Character_entry_Yanlao.png/300px-Character_entry_Yanlao.png?78e5b4" alt="Yanlao" onerror="this.src='https://via.placeholder.com/360x200?text=Yanlao'"></div>
+          <div class="person-text">
+            <h4>Yanlao</h4>
+            <p class="muted">Yanlao, el guardián del legado, defiende los tesoros antiguos del Consejo. Pero su apego al pasado le impide ver el sufrimiento actual, y su batalla revela cómo el legado se convierte en prisión</p>
+          </div>
+        </section>
+
+        <!-- Jiequan -->
+        <section class="person">
+          <div class="person-img"><img src="https://ninesols.wiki.gg/images/thumb/Character_entry_Jiequan.png/300px-Character_entry_Jiequan.png?13efe5" alt="Jiequan" onerror="this.src='https://via.placeholder.com/360x200?text=Jiequan'"></div>
+          <div class="person-text">
+            <h4>Jiequan</h4>
+            <p class="muted">Jiequan, el guerrero del clan caído, busca recuperar su gloria a través del dolor. Su filosofía —que el sufrimiento purifica— se enfrenta a la de Yi: que el sufrimiento no es destino.</p>
+          </div>
+        </section>
+
+        <!-- Fengs -->
+        <section class="person">
+          <div class="person-img"><img src="https://preview.redd.it/the-fengs-fuxi-nuwa-from-nine-sols-v0-v1fkuhw8smid1.png?width=1080&crop=smart&auto=webp&s=e7460eddf835a7b55764cf34d5402983e2c83b5e" alt="Fengs" onerror="this.src='https://via.placeholder.com/360x200?text=Fengs'"></div>
+          <div class="person-text">
+            <h4>Fengs</h4>
+            <p class="muted">The Fengs, los hermanos de la desenfrenada obediencia, encarnan la corrupción del poder desde dentro: diversión y caos controlado al servicio del Consejo.</p>
+          </div>
+        </section>
+
+        <!-- Lady Ethereal -->
+        <section class="person">
+          <div class="person-img"><img src="https://ninesols.wiki.gg/images/thumb/Character_entry_LadyEthereal.png/300px-Character_entry_LadyEthereal.png?e1646f" alt="Lady Ethereal" onerror="this.src='https://via.placeholder.com/360x200?text=Lady+Ethereal'"></div>
+          <div class="person-text">
+            <h4>Lady Ethereal</h4>
+            <p class="muted">Lady Ethereal, la arquitecta de los sueños y alucinaciones, permitió el proyecto que iba a salvar a su gente. Su culpa y su tormento interno la convierten en un monstruo de su propio miedo.</p>
+          </div>
+        </section>
+
+        <!-- Eigong -->
+        <section class="person">
+          <div class="person-img"><img src="https://ninesols.wiki.gg/images/thumb/Character_entry_Eigong.png/300px-Character_entry_Eigong.png?f62c1f" alt="Eigong" onerror="this.src='https://via.placeholder.com/360x200?text=Eigong'"></div>
+          <div class="person-text">
+            <h4>Eigong</h4>
+            <p class="muted">Eigong, la maestra trascendida, creyó que podía dominar la muerte y los Solarianos. Su visión científica convertida en tiranía obliga a Yi a decidir si él seguirá sus pasos o romperá el ciclo.</p>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Historia -->
+  <div class="modal" id="modal-historia" aria-hidden="true" role="dialog" aria-labelledby="title-historia">
+    <div class="modal-overlay" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close aria-label="Volver atrás">← Volver atrás</button>
+      <div class="modal-inner">
+        <h2 id="title-historia">Historia</h2>
+        <p class="muted">
+          En un mundo conocido como New Kunlun, los antiguos Solarianos —una civilización avanzada de origen alienígena— buscaron escapar de su extinción causada por una plaga mortal llamada Tianhuo. Para sobrevivir, sus líderes, los llamados Nueve Soles, crearon el Proyecto Pebetero Eterno, una tecnología que les permitiría suspender sus almas en un estado virtual mientras esperaban la cura.
+
+Sin embargo, el proceso exigía enormes sacrificios y llevó a una era de corrupción y traición. Entre ellos estaba Yi, un antiguo guerrero vinculado al proyecto, quien fue traicionado y dado por muerto. Gracias al poder de la misteriosa planta Fusang, Yi logra sobrevivir en un largo letargo.
+
+Siglos después, despierta en un mundo dominado por los Nueve Soles, que ahora gobiernan con mano de hierro, fusionando antiguas creencias taoístas con tecnología divina. Yi emprende un viaje de venganza y redención, enfrentándose a cada Sol en busca de respuestas sobre su pasado, su hermana Heng, y el verdadero propósito detrás del Proyecto.
+
+A medida que avanza, Yi descubre los secretos del origen de su pueblo, el costo del poder, y la delgada línea entre salvar y destruir.
+
+Nine Sols es una historia de memoria, sacrificio y humanidad, donde la antigua mitología china se entrelaza con una visión tecnológica del alma.
+        </p>
+
+        <h4>Temas centrales</h4>
+        <ul class="muted">
+          <li>Redención y destino</li>
+          <li>Choque entre lo humano y lo divino</li>
+          <li>Relación entre familia, memoria y sacrificio</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Mecánicas -->
+  <div class="modal" id="modal-mecanicas" aria-hidden="true" role="dialog" aria-labelledby="title-mecanicas">
+    <div class="modal-overlay" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close aria-label="Volver atrás">← Volver atrás</button>
+      <div class="modal-inner">
+        <h2 id="title-mecanicas">Mecánicas del juego</h2>
+        <ul class="muted">
+          <li>Combate centrado en parry, esquivas y timing.</li>
+          <li>Exploración estilo metroidvania: desbloqueo de zonas y habilidades.</li>
+          <li>Jefes con múltiples fases y mecánicas únicas.</li>
+          <li>Progresión de habilidades y mejoras de equipo.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Mitología -->
+  <div class="modal" id="modal-mitologia" aria-hidden="true" role="dialog" aria-labelledby="title-mitologia">
+    <div class="modal-overlay" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close aria-label="Volver atrás">← Volver atrás</button>
+      <div class="modal-inner">
+        <h2 id="title-mitologia">Mitología China y referencias</h2>
+        <p class="muted">
+          Nine Sols toma inspiración de relatos y símbolos chinos: la iconografía solar, héroes mitológicos y rituales.
+          Estas referencias enriquecen los objetos, las localizaciones y la motivación de los personajes.
+        </p>
+
+        <h4>Ejemplos</h4>
+        <ul class="muted">
+          <li><strong>Sol / Fuego:</strong> símbolo de purificación, juicio y renacimiento.</li>
+          <li><strong>Reliquias:</strong> vínculos con ancestros y pactos rotos.</li>
+          <li><strong>Rituales:</strong> actos que alteran la balanza entre lo humano y lo divino.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===========================
+       SCRIPT: manejo de modales, foco, teclas y accesibilidad
+       ============================ -->
+  <script>
+    (function () {
+      // Helpers
+      const openModal = (modal) => {
+        if (!modal) return;
+        modal.dataset.open = "true";
+        modal.setAttribute('aria-hidden', 'false');
+        // save previously focused element
+        modal._previousFocus = document.activeElement;
+        const closeBtn = modal.querySelector('[data-close]');
+        if (closeBtn) closeBtn.focus();
+        document.body.classList.add('modal-open');
+      };
+
+      const closeModal = (modal) => {
+        if (!modal) return;
+        modal.removeAttribute('data-open');
+        modal.setAttribute('aria-hidden', 'true');
+        // restore focus
+        const prev = modal._previousFocus;
+        if (prev) prev.focus();
+        document.body.classList.remove('modal-open');
+      };
+
+      // Open modal by data-modal attribute on links
+      document.querySelectorAll('[data-modal]').forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const id = link.getAttribute('data-modal');
+          const modal = document.getElementById(id);
+          openModal(modal);
+        });
+      });
+
+      // Close buttons and overlay (data-close)
+      document.querySelectorAll('[data-close]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          // find parent modal
+          const modal = btn.closest('.modal');
+          closeModal(modal);
+        });
+      });
+
+      // click outside (overlay) closes
+      document.querySelectorAll('.modal-overlay').forEach(overlay => {
+        overlay.addEventListener('click', (e) => {
+          const modal = overlay.closest('.modal');
+          closeModal(modal);
+        });
+      });
+
+      // ESC to close the topmost open modal
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          const open = document.querySelector('.modal[data-open="true"]');
+          if (open) closeModal(open);
+        }
+      });
+
+      // Prevent scroll when modal open
+      const observer = new MutationObserver(() => {
+        const anyOpen = !!document.querySelector('.modal[data-open="true"]');
+        document.documentElement.style.overflow = anyOpen ? 'hidden' : '';
+      });
+      document.querySelectorAll('.modal').forEach(m => observer.observe(m, { attributes: true }));
+
+      // Basic focus trap inside modal (tab wrap)
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Tab') return;
+        const modal = document.querySelector('.modal[data-open="true"]');
+        if (!modal) return;
+        const focusable = modal.querySelectorAll('button, [href], input, textarea, select, [tabindex]:not([tabindex="-1"])');
+        if (focusable.length === 0) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      });
+
+      // Theme toggle (simple)
+      const themeBtn = document.getElementById('themeToggle');
+      themeBtn && themeBtn.addEventListener('click', () => {
+        document.body.classList.toggle('light-theme');
+      });
+
+      // Mobile menu toggle
+      const menuBtn = document.getElementById('menuBtn');
+      const nav = document.querySelector('.main-nav');
+      if (menuBtn && nav) {
+        menuBtn.addEventListener('click', () => {
+          nav.classList.toggle('open');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

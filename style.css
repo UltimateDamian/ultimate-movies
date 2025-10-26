@@ -1,0 +1,110 @@
+/* ------------------------------
+   Paleta y variables (Nine Sols)
+   ------------------------------ */
+:root{
+  --bg: #080607;          /* fondo oscuro profundo */
+  --panel: #0f1113;       /* tarjetas / paneles */
+  --muted: #bfc8d2;       /* texto secundario */
+  --accent: #b33a2f;      /* rojo intenso */
+  --accent-2: #f2c57c;    /* dorado suave */
+  --text: #f4f7fb;        /* texto principal */
+  --glass: rgba(255,255,255,0.03);
+  --radius: 12px;
+}
+
+/* Tema claro opcional (actívalo con body.light-theme) */
+body.light-theme{
+  --bg: #f6f3ee;
+  --panel: #ffffff;
+  --muted: #4a5566;
+  --accent: #8b1f1a;
+  --accent-2: #c98f3b;
+  --text: #0b1020;
+}
+
+/* Reset básico */
+*{box-sizing:border-box}
+html,body{height:100%; margin:0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; -webkit-font-smoothing:antialiased}
+body{background: linear-gradient(180deg,var(--bg), #030303); color:var(--text); line-height:1.45}
+
+/* Contenedor */
+.container{max-width:1100px; margin:0 auto; padding:20px}
+
+/* Header */
+.site-header{position:sticky; top:0; z-index:60; backdrop-filter: blur(6px); background:linear-gradient(180deg, rgba(0,0,0,0.25), transparent)}
+.header-inner{display:flex; align-items:center; justify-content:space-between; gap:12px}
+.brand{font-weight:800; font-size:1.25rem; letter-spacing:1px}
+.main-nav ul{display:flex; gap:12px; list-style:none; margin:0; padding:0}
+.main-nav a{color:var(--muted); text-decoration:none; padding:8px 10px; border-radius:8px}
+.main-nav a:hover{color:var(--text); background:var(--glass)}
+.controls{display:flex; gap:8px; align-items:center}
+.theme-btn, .hamburger{background:transparent; border:1px solid rgba(255,255,255,0.04); color:var(--muted); padding:8px 10px; border-radius:8px}
+
+/* Hero */
+.hero{display:grid; grid-template-columns:1fr 420px; gap:24px; align-items:center; margin:28px 0}
+.lead{color:var(--muted)}
+.credit{color:var(--muted)}
+.cover-img{width:100%; border-radius:12px; box-shadow: 0 12px 36px rgba(0,0,0,0.7)}
+
+/* Overview */
+.overview{margin:18px 0}
+.overview-cards{display:flex; gap:12px}
+.overview-card{flex:1; background:var(--panel); padding:14px; border-radius:12px; box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+
+/* Footer */
+.site-footer{margin:40px auto; color:var(--muted); text-align:center}
+
+/* ====== MODALES ====== */
+/* Modal base */
+.modal{position:fixed; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; opacity:0; transition:opacity 320ms ease; z-index:120}
+.modal[data-open="true"]{pointer-events:all; opacity:1}
+
+/* overlay: el fondo oscuro que bloquea la pagina */
+.modal-overlay{position:absolute; inset:0; background:linear-gradient(180deg, rgba(2,6,10,0.7), rgba(2,6,10,0.85)); backdrop-filter: blur(4px);}
+
+/* Panel modal (contenido) */
+.modal-panel{position:relative; width: min(1100px, 94%); max-height:86vh; overflow:auto; border-radius:var(--radius); box-shadow:0 24px 80px rgba(0,0,0,0.7); transform:translateY(8px); transition:transform 320ms cubic-bezier(.2,.9,.3,1)}
+.modal[data-open="true"] .modal-panel{transform:translateY(0)}
+
+/* contenido interior */
+.modal-inner{background:linear-gradient(180deg, rgba(10,10,12,0.95), rgba(6,6,8,0.95)); padding:22px; border-radius:inherit; border:1px solid rgba(255,255,255,0.03)}
+.modal-inner h2{margin-top:0; color:var(--accent);}
+
+/* Close button top-left */
+.modal-close{position:absolute; top:12px; left:12px; background:transparent; color:var(--accent-2); border:none; padding:8px 10px; border-radius:8px; font-weight:700; cursor:pointer}
+.modal-close:hover{color:var(--text)}
+
+/* Grid inside modal for image + text */
+.modal-grid{display:grid; grid-template-columns:460px 1fr; gap:18px; align-items:start}
+.modal-img img{width:100%; height:auto; border-radius:10px; display:block}
+.modal-text p{color:var(--muted)}
+.small{font-size:0.9rem}
+
+/* Sections of multiple persons */
+.person{display:flex; gap:12px; margin:14px 0; align-items:flex-start; background:transparent; padding:8px 0; border-bottom:1px dashed rgba(255,255,255,0.02)}
+.person-img img{width:360px; height:200px; object-fit:cover; border-radius:10px}
+.person-text h4{margin:0}
+.person-text .muted{margin-top:6px}
+
+/* Scrollbar custom (solo para estética) */
+.modal-panel::-webkit-scrollbar{width:10px}
+.modal-panel::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.03); border-radius:10px}
+
+/* Accessibility focus */
+:focus{outline:none}
+a:focus, button:focus{outline:2px dashed var(--accent-2); outline-offset:3px}
+
+/* When modal open prevent body scroll (class toggled by JS) */
+body.modal-open{overflow:hidden}
+
+/* Responsive */
+@media (max-width:1100px){
+  .modal-grid{grid-template-columns:1fr}
+  .person-img img{width:100%; height:160px; object-fit:cover}
+}
+@media (max-width:700px){
+  .hero{grid-template-columns:1fr}
+  .main-nav ul{display:none}
+  .hamburger{display:inline-block}
+  .main-nav.open ul{display:flex; position:absolute; right:20px; top:64px; background:var(--panel); padding:12px; border-radius:8px; box-shadow:0 8px 30px rgba(0,0,0,0.6); flex-direction:column}
+}
